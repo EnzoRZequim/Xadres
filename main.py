@@ -1,3 +1,2 @@
-import Tabuleiro
-import Casa
+from tabuleiro import Tabuleiro
 
