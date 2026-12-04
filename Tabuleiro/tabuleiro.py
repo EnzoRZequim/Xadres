@@ -1,4 +1,4 @@
-from Tabuleiro.casa import Casa
+from casa import Casa
 
 class Tabuleiro():
     def criarTabuleiro(self):
@@ -21,9 +21,12 @@ class Tabuleiro():
                 indiceCor     = (indiceCor + 1) % len(cor)
 
             tabuleiro.append(linha)
-            indiceCor     = (indiceCor + 1) % len(cor)    
 
-        print(tabuleiro)
+            indiceCor     = (indiceCor + 1) % len(cor)    
+        # print(tabuleiro)
+        for linha in tabuleiro:
+            print(f"\t{linha}")
 
 t = Tabuleiro()
 t.criarTabuleiro()
+print("Tabuleiro criado com sucesso!")
