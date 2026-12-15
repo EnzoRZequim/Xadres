@@ -1,2 +1,4 @@
-from tabuleiro import Tabuleiro
+from Tabuleiro.tabuleiro import Tabuleiro
 
+t = Tabuleiro()
+t.exibirTabuleiro()

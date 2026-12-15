@@ -1,16 +1,19 @@
-from casa import Casa
+from Tabuleiro.casa import Casa
 
 class Tabuleiro():
-    def criarTabuleiro(self):
+    def __init__(self):
+        self.tabuleiro = self._criarCasas()
+
+    # O Certo não é Cria tabuleiro?
+    def _criarCasas(self): 
 
         linhas  = list(range(1, 9))
         colunas = list("ABCDEFGH")
         cor     = ["Preto", "Branco"]
 
-        indiceCor       = 0
-
-        # tabuleiro = [[casa for _ in range(8)] for _ in range(8)]
+        indiceCor = 0
         tabuleiro = []
+
         for indiceLinhas in range(8):
             linha = []
 
@@ -22,11 +25,14 @@ class Tabuleiro():
 
             tabuleiro.append(linha)
 
-            indiceCor     = (indiceCor + 1) % len(cor)    
-        # print(tabuleiro)
-        for linha in tabuleiro:
-            print(f"\t{linha}")
+            indiceCor     = (indiceCor + 1) % len(cor)  
+        return tabuleiro
 
-t = Tabuleiro()
-t.criarTabuleiro()
-print("Tabuleiro criado com sucesso!")
+
+    def exibirTabuleiro(self):
+        for linha in self.tabuleiro:
+            print(f"{linha}")
+
+
+
+
