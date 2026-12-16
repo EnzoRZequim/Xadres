@@ -32,7 +32,3 @@ class Tabuleiro():
     def exibirTabuleiro(self):
         for linha in self.tabuleiro:
             print(f"{linha}")
-
-
-
-
